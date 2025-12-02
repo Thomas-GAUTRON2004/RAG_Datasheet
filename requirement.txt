@@ -1,0 +1,6 @@
+Pillow
+transformers
+torch
+accelerate
+huggingface-hub
+pymupdf
